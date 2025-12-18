@@ -1,0 +1,8 @@
+{
+  "name": "MathSolver AI",
+  "description": "Upload algebra or geometry homework photos for instant solutions and interactive voice explanations powered by Gemini.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
